@@ -1,7 +1,7 @@
  
-# CivicConnect – Local Problem Reporting & Management System
+# LocalConnect – Local Problem Reporting & Management System
 
-**CivicConnect** is a MERN-stack web application designed to bridge the communication gap between citizens and local authorities. It provides a centralized platform where citizens can report local problems, upload supporting images, vote on existing issues, and track the progress of reported complaints.
+**LocalConnect** is a MERN-stack web application designed to bridge the communication gap between citizens and local authorities. It provides a centralized platform where citizens can report local problems, upload supporting images, vote on existing issues, and track the progress of reported complaints.
 
 The platform helps administrators manage reported issues, assign teams, and update resolution statuses, making local problem management more transparent and efficient.
 
@@ -56,38 +56,49 @@ The platform helps administrators manage reported issues, assign teams, and upda
 ##  Project Structure
 
 ```text
-CivicConnect/
+LocalConnect/
 │
-├── Backend/
+├── backend/
+│   ├── config/
 │   ├── controllers/
+│   ├── database/
+│   ├── middleware/
 │   ├── models/
 │   ├── routes/
-│   ├── middleware/
-│   ├── config/
-│   ├── .env
+│   ├── services/
+│   ├── .gitignore
+│   ├── package.json
+│   ├── package-lock.json
 │   └── server.js
 │
-├── Frontend/
+├── frontend/
 │   ├── public/
+│   │
 │   ├── src/
+│   │   ├── assets/
 │   │   ├── components/
 │   │   ├── pages/
 │   │   ├── styles/
-│   │   └── App.jsx
-│   └── package.json
+│   │   ├── api.js
+│   │   ├── App.css
+│   │   ├── App.jsx
+│   │   ├── index.css
+│   │   └── main.jsx
+│   │
+│   └── ...
 │
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
-*Note: The structure above represents the intended organization. Adjust folder names to match the actual repository.*
 
 ## Installation and Setup
 
 ### 1. Clone the Repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
-cd CivicConnect
+git clone https://github.com/Vivek-makingbig/LocalConnect.git
+cd LocalConnect
 ```
 
 ### 2. Set Up the Backend
@@ -100,9 +111,16 @@ npm install
 Create a `.env` file inside the Backend directory:
 
 ```env
-PORT=5000
-MONGO_URI=your_mongodb_connection_string
-JWT_SECRET=your_secret_key
+port=Your port number
+MONGO_URI="Your mongoDB uri"
+CLIENT_SECRET_KEY="Your client secret key"
+CLOUDINARY_CLOUD_NAME=Your cloud name
+CLOUDINARY_API_KEY=Your cloud api key
+CLOUDINARY_API_SECRET=Your Cloud api secret
+OTP_ENCRYPTION_KEY=Your otp encryption key
+OTP_HASH_SECRET=Your otp hash secret
+EMAIL_USER=User email
+EMAIL_PASS=Password
 ```
 
 Start the backend:
@@ -162,7 +180,7 @@ http://localhost:5000
 
 B.Tech – Computer Science and Engineering (IoT)
 
-**Project:** CivicConnect – Local Problem Reporting & Management System
+**Project:** LocalConnect – Local Problem Reporting & Management System
 
 ---
 
