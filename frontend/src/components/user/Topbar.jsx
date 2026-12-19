@@ -23,7 +23,7 @@ const navigate = useNavigate();
 <div className="topbar">
 
   <div className="welcome">
-    <h3>Civic<span>Connect</span></h3>
+    <h3>Local<span>Connect</span></h3>
     <p>Report incidents and stay updated with emergency alerts.</p>
   </div>
 

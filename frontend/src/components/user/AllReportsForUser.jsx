@@ -61,7 +61,7 @@ function AllReportsForUser() {
 
   return (
     <div className="card">
-      <h3>All Disaster Reports</h3>
+      <h3>All local Reports</h3>
 
       <div className="notice-container">
         {reports.length > 0 ? (

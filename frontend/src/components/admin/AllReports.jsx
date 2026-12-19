@@ -161,7 +161,7 @@ function AllReports() {
 
 
      <div className="card">
-    <h3>All Disaster Reports</h3>
+    <h3>All Local Reports</h3>
 
     <div className="notice-container">
       {reports.length > 0 ? (

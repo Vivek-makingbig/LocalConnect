@@ -216,3 +216,16 @@ body {
   background-color: #ea580c;
 }
 
+
+
+
+/* Name heading  */
+.rescue-brand {
+    color: white;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.rescue-brand span {
+    color:#f97316;
+}

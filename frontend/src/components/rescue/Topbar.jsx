@@ -1,6 +1,7 @@
 import React from "react";
 import {logout} from '../../api';
 import {useNavigate} from "react-router-dom"
+import "../../styles/rescue.css";
 
 function Topbar() {
   const navigate = useNavigate();
@@ -19,7 +20,9 @@ function Topbar() {
   return (
     <div className="topbar">
 
-      <h3>Rescue Team Dashboard</h3>
+       <h3 className="rescue-brand">
+    Local<span>Connect</span>
+     </h3>
 
       <div className="profile">
         <span>Welcome, Rescue Team</span>

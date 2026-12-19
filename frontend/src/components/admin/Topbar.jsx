@@ -32,7 +32,7 @@ function Topbar() {
 <div className="topbar">
 
   <h3 className="admin-brand">
-    Civic<span>Connect</span>
+    Local<span>Connect</span>
   </h3>
 
   <div className="profile">

@@ -234,7 +234,7 @@ function HowItWorks() {
           a problem that deserves to be addressed.
         </p>
 
-        <a href="/report" className="how-cta-btn">
+        <a href="/register" className="how-cta-btn">
           Report a Problem
         </a>
       </section>

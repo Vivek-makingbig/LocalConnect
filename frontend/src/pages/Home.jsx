@@ -57,7 +57,7 @@ function Home() {
         </div>
 
         <div className="hero-buttons">
-          <a href="/register" className="primary-btn">Report Disaster</a>
+          <a href="/register" className="primary-btn">Report Local problems</a>
           <a href="/login" className="secondary-btn">Login</a>
         </div>
 
