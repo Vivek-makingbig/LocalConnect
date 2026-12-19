@@ -55,16 +55,21 @@ The application is deployed and accessible here:
 ![alt text](image-2.png)
 
 ### User Dashboard
-<!-- ![User Dashboard](./assets/screenshots/user-dashboard.png) -->
-
-### Report Submission
-<!-- ![Report Submission](./assets/screenshots/report-submission.png) -->
+![alt text](image-3.png)
+![alt text](image-4.png)
+![alt text](image-5.png)
+### Report submission confirmation
+![alt text](image-12.png)
 
 ### Admin Dashboard
-<!-- ![Admin Dashboard](./assets/screenshots/admin-dashboard.png) -->
+![alt text](image-6.png)
+![alt text](image-7.png)
+![alt text](image-8.png)
+![alt text](image-9.png)
+![alt text](image-10.png)
 
 ### Rescue Dashboard
-<!-- ![Rescue Dashboard](./assets/screenshots/rescue-dashboard.png) -->
+![alt text](image-11.png)
 
 ## Problem Statement
 
